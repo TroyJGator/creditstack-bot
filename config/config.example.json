@@ -1,0 +1,34 @@
+{
+  "subreddit": "CreditStack",
+  "botAccount": "CreditStackBot",
+  "features": {
+    "scheduledPosts": true,
+    "autoFlair": true,
+    "communityResponses": true,
+    "moderationAssist": true,
+    "analytics": true
+  },
+  "schedule": {
+    "timezone": "America/New_York",
+    "postTimes": {
+      "monday": "09:00",
+      "wednesday": "09:00",
+      "thursday": "12:00",
+      "friday": "09:00",
+      "saturday": "10:00"
+    }
+  },
+  "engagement": {
+    "maxResponsesPerRun": 5,
+    "minKeywordMatches": 2,
+    "cooldownHours": 24
+  },
+  "moderation": {
+    "flagOnly": true,
+    "autoRemove": false,
+    "spamThreshold": 2
+  },
+  "analytics": {
+    "retentionDays": 365
+  }
+}

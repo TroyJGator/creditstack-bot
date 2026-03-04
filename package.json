@@ -1,0 +1,34 @@
+{
+  "name": "creditstack-bot",
+  "version": "0.1.0",
+  "description": "Community management and engagement bot for r/CreditStack",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dry-run": "node src/bot.js --dry-run",
+    "test": "jest",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "reddit",
+    "bot",
+    "community-management",
+    "credit",
+    "moderation"
+  ],
+  "author": "Troy Johnston",
+  "license": "MIT",
+  "dependencies": {
+    "snoowrap": "^1.23.0",
+    "node-cron": "^3.0.3",
+    "winston": "^3.11.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.56.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

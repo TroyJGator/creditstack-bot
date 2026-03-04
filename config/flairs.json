@@ -1,0 +1,40 @@
+{
+  "flairs": [
+    {
+      "name": "Strategy",
+      "keywords": ["strategy", "stacking", "approach", "method", "plan", "technique", "optimize"],
+      "cssClass": "strategy",
+      "color": "#2196F3"
+    },
+    {
+      "name": "Beginner",
+      "keywords": ["beginner", "new to", "first card", "starting out", "help me", "just started", "credit newbie"],
+      "cssClass": "beginner",
+      "color": "#4CAF50"
+    },
+    {
+      "name": "Discussion",
+      "keywords": ["what do you think", "thoughts on", "opinions", "discuss", "debate", "unpopular opinion"],
+      "cssClass": "discussion",
+      "color": "#FF9800"
+    },
+    {
+      "name": "Success Story",
+      "keywords": ["success", "approved", "got my", "finally", "milestone", "achievement", "hit my goal"],
+      "cssClass": "success",
+      "color": "#9C27B0"
+    },
+    {
+      "name": "Question",
+      "keywords": ["how do", "what is", "can i", "should i", "is it possible", "anyone know", "help with"],
+      "cssClass": "question",
+      "color": "#F44336"
+    },
+    {
+      "name": "Data Point",
+      "keywords": ["data point", "approval", "denied", "application", "hard pull", "credit limit", "cli"],
+      "cssClass": "datapoint",
+      "color": "#607D8B"
+    }
+  ]
+}

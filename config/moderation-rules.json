@@ -1,0 +1,25 @@
+{
+  "spamPatterns": [
+    "dm me",
+    "check my profile",
+    "link in bio",
+    "guaranteed approval",
+    "free money",
+    "act now",
+    "limited time",
+    "click here",
+    "earn money fast",
+    "credit repair scam",
+    "buy tradelines",
+    "cpn number",
+    "synthetic identity"
+  ],
+  "minAccountAge": 1,
+  "minKarma": 5,
+  "maxLinksPerPost": 3,
+  "bannedDomains": [],
+  "requireFlairAfterMinutes": 60,
+  "flagOnly": true,
+  "autoRemove": false,
+  "notes": "This bot flags only — it never auto-removes. All flagged content goes to the mod queue for human review."
+}

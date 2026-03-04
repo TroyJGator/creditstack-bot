@@ -1,0 +1,49 @@
+{
+  "entries": [
+    {
+      "dayOfWeek": "Monday",
+      "time": "09:00",
+      "title": "Strategy Deep Dive: {{topic}}",
+      "template": "strategy-guide",
+      "category": "strategy",
+      "vars": {},
+      "posted": false
+    },
+    {
+      "dayOfWeek": "Wednesday",
+      "time": "09:00",
+      "title": "Wins Wednesday — Share Your Credit Wins This Week!",
+      "template": "weekly-recurring",
+      "category": "community",
+      "vars": { "threadType": "wins" },
+      "posted": false
+    },
+    {
+      "dayOfWeek": "Thursday",
+      "time": "12:00",
+      "title": "Beginner Q&A Thread — No Question Too Basic",
+      "template": "weekly-recurring",
+      "category": "beginner",
+      "vars": { "threadType": "qa" },
+      "posted": false
+    },
+    {
+      "dayOfWeek": "Friday",
+      "time": "09:00",
+      "title": "FAQ Friday: This Week's Most Asked Questions",
+      "template": "weekly-recurring",
+      "category": "faq",
+      "vars": { "threadType": "faq" },
+      "posted": false
+    },
+    {
+      "dayOfWeek": "Saturday",
+      "time": "10:00",
+      "title": "Strategy Saturday — Advanced Discussion Thread",
+      "template": "weekly-recurring",
+      "category": "advanced",
+      "vars": { "threadType": "strategy" },
+      "posted": false
+    }
+  ]
+}
